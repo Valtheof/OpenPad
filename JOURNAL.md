@@ -3,7 +3,7 @@ title: "OpenPad"
 github: "http://github.com/Valtheof/OpenPad"
 description: "This is a custom macropad with bluetooth and usb capabillities that has 8 programmable, a volume knob and a music player attached. I am building it to learn making pcb's and because i need a macropad to make using apps easier"
 created_at: "2026-11-29"
-total_time: "6h 30m"
+total_time: "8h 30m"
 ---
 
 # November 26, 2026: Started to design the macropad
@@ -35,3 +35,14 @@ Today I finished the pcb design, I routed all the components and I planned the s
 ![](https://fabricate.hackclub-assets.com/fc3988c59ebacea7fd3f832b40ec4ea0d1de55380fa6da3e0ea3f0df9797ec2c/image-png/image-2.png)
 
 **Total time spent: 2h 30m**
+
+# November 30, 2026: Started the 3d design
+<!-- fabricate:entry 4269 -->
+
+Today I started the 3d design. I exported the 3d model of the pcb and I started building a case around it. I used FreeCAD and because it was the first time I've ever used it I spent a lot of time trying to get my result.
+
+![](https://fabricate.hackclub-assets.com/00460456c5a86879cbfcf969c0f5ab9d468a52e762aad131ba41d5958c13b9b3/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/9158d4cfd8bd9bd514ec808d6ababe7e6126e03f3332b860be0188f303a10767/image-png/image.png)
+
+**Total time spent: 2h**
